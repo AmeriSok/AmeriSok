@@ -4,8 +4,6 @@
 
 
 <div align="center">
-   <a href="https://www.github.com/BVFreak" target="_blank">
-   <img src=https://img.shields.io/badge/follow%20me-black.svg?&style=for-the-badge&logo=github&logoColor=white alt="follow me" style="margin-bottom: 5px;" /></a>
    <a href="https://youtube.com/@bv_freak" target="_blank">
    <img src=https://img.shields.io/badge/youtube-red.svg?&style=for-the-badge&logo=youtube&logoColor=white alt="youtube channel" style="margin-bottom: 5px;" /></a>
    <a href="https://discord.gg/Hm9gEJ6EYU" target="_blank">
